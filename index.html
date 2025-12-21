@@ -4,169 +4,187 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Авион</title>
+    <link rel="stylesheet" href="style.css">
 </head>
-<body>
-    <header>
-        <img src="/DPO/assets/icon/Search.png" alt="Поиск">
-        <img src="/DPO/assets/icon/logo.png" alt="Лого Авион">
-        <img src="/DPO/assets/icon/Shopping--cart.png" alt="Корзина">
-        <img src="/DPO/assets/icon/User--avatar.png" alt="Личный кабинет">
-        <nav>
-            <ul>
-                <li><a href="#">Горшки</a></li>
-                <li><a href="#">Керамика</a></li>
-                <li><a href="#">Столы</a></li>
-                <li><a href="#">Стулья</a></li>
-                <li><a href="#">Посуда</a></li>
-                <li><a href="#">Столовые принадлежности</a></li>
-                <li><a href="#">Столовые приборы</a></li>
+<body class="page">
+    <header class="header">
+        <div class="header__top">
+            <img class="header__icon header__icon--search" src="/DPO/assets/icon/Search.png" alt="Поиск">
+            <img class="header__logo" src="/DPO/assets/icon/logo.png" alt="Лого Авион">
+            <div class="header__user-actions">
+                <img class="header__icon header__icon--cart" src="/DPO/assets/icon/Shopping--cart.png" alt="Корзина">
+                <img class="header__icon header__icon--avatar" src="/DPO/assets/icon/User--avatar.png" alt="Личный кабинет">
+            </div>
+        </div>
+        <nav class="header__nav">
+            <ul class="nav__list">
+                <li class="nav__item"><a href="#hero" class="nav__link">Главная</a></li>
+                <li class="nav__item"><a href="#features" class="nav__link">Преимущества</a></li>
+                <li class="nav__item"><a href="#new-ceramics" class="nav__link">Новая керамика</a></li>
+                <li class="nav__item"><a href="#popular-products" class="nav__link">Популярное</a></li>
+                <li class="nav__item"><a href="#about" class="nav__link">О нас</a></li>
+                <li class="nav__item"><a href="#newsletter" class="nav__link">Рассылка</a></li>
+                <li class="nav__item"><a href="#footer" class="nav__link">Контакты</a></li>
             </ul>
         </nav>
-
     </header>
 
-    <main>
-        <section>
-            <h1>Бренд будущего с&nbsp;нестареющим дизайном</h1>
-            <button>Посмотреть коллекцию</button>
-            <p>Наше дело не&nbsp;так однозначно, как может показаться: укрепление и&nbsp;развитие внутренней структуры обеспечивает актуальность позиций, занимаемых участниками в&nbsp;отношении поставленных задач. Таким образом, реализация намеченных плановых заданий способствует подготовке и&nbsp;реализации кластеризации усилий.</p>
-            <aside>
-                <img src="/DPO/assets/img/Photo.png" alt="">
+    <main class="main">
+        <section id="hero" class="hero">
+            <div class="hero__content">
+                <h1 class="hero__title">Бренд будущего с&nbsp;нестареющим дизайном</h1>
+                <button class="button button--primary">Посмотреть коллекцию</button>
+                <p class="hero__description">Наше дело не&nbsp;так однозначно, как может показаться: укрепление и&nbsp;развитие внутренней структуры обеспечивает актуальность позиций, занимаемых участниками в&nbsp;отношении поставленных задач. Таким образом, реализация намеченных плановых заданий способствует подготовке и&nbsp;реализации кластеризации усилий.</p>
+            </div>
+            <aside class="hero__image">
+                <img src="/DPO/assets/img/Photo.png" alt="Главное изображение">
             </aside>
         </section>
-            <h2>Что отличает наш бренд от других</h2>
-            <ul>
-                <li>
-                    <img src="/DPO/assets/icon/Delivery.png" alt="">
-                    <h3>Доставка на&nbsp;следущий день</h3>
-                    <p>Закажи до&nbsp;13:00 и&nbsp;получи посылку завтра</p>
+
+        <section id="features" class="features">
+            <h2 class="section-title">Что отличает наш бренд от других</h2>
+            <ul class="features__list">
+                <li class="feature">
+                    <img class="feature__icon" src="/DPO/assets/icon/Delivery.png" alt="">
+                    <h3 class="feature__title">Доставка на&nbsp;следущий день</h3>
+                    <p class="feature__description">Закажи до&nbsp;13:00 и&nbsp;получи посылку завтра</p>
                 </li>
-                <li>
-                    <img src="/DPO/assets/icon/Checkmark--outline.png" alt="">
-                    <h3>Сделано настоящими мастерами</h3>
-                    <p>Изделия ручной работы, созданные с&nbsp;настоящей страстью и&nbsp;мастерством</p>
+                <li class="feature">
+                    <img class="feature__icon" src="/DPO/assets/icon/Checkmark--outline.png" alt="">
+                    <h3 class="feature__title">Сделано настоящими мастерами</h3>
+                    <p class="feature__description">Изделия ручной работы, созданные с&nbsp;настоящей страстью и&nbsp;мастерством</p>
                 </li>
-                <li>
-                    <img src="/DPO/assets/icon/Purchase.png" alt="">
-                    <h3>Непревзойденные цены</h3>
-                    <p>За&nbsp;наши материалы и&nbsp;качество вы&nbsp;нигде не&nbsp;найдете более выгодных цен.</p>
+                <li class="feature">
+                    <img class="feature__icon" src="/DPO/assets/icon/Purchase.png" alt="">
+                    <h3 class="feature__title">Непревзойденные цены</h3>
+                    <p class="feature__description">За&nbsp;наши материалы и&nbsp;качество вы&nbsp;нигде не&nbsp;найдете более выгодных цен.</p>
                 </li>
-                <li>
-                    <img src="/DPO/assets/icon/Sprout.png" alt="">
-                    <h3>Переработанная упаковка</h3>
-                    <p>Мы&nbsp;используем 100% переработанную упаковку, чтобы обеспечить управляемый экологический след</p>
-                </li>
-            </ul>
-        <section>
-            <h2>Новая керамика</h2>
-            <ul>
-                <li>
-                    <img src="/DPO/assets/img/Photo.png" alt="">
-                    <h3>Стул Данди</h3>
-                    <p>&euro;250</p>
-                </li>
-                <li>
-                    <img src="/DPO/assets/img/image.png" alt="">
-                    <h3>Деревенские вазы</h3>
-                    <p>&euro;155</p>
-                </li>
-                <li>
-                    <img src="/DPO/assets/img/Photoa.png" alt="">
-                    <h3>Шелковая ваза</h3>
-                    <p>&euro;125</p>
-                </li>
-                <li>
-                    <img src="/DPO/assets/img/Photob.png" alt="">
-                    <h3>Лампа Люси</h3>
-                    <p>&euro;399</p>
+                <li class="feature">
+                    <img class="feature__icon" src="/DPO/assets/icon/Sprout.png" alt="">
+                    <h3 class="feature__title">Переработанная упаковка</h3>
+                    <p class="feature__description">Мы&nbsp;используем 100% переработанную упаковку, чтобы обеспечить управляемый экологический след</p>
                 </li>
             </ul>
-            <button>Посмотреть коллекцию</button>
         </section>
 
-        <section>
-            <h2>Наши популярные продукты</h2>
-            <ul>
-                <li>
-                    <img src="/DPO/assets/img/Large.png" alt="">
-                    <h3>Диван из&nbsp;замши &laquo;Тополь&raquo;</h3>
-                    <p>&euro;980</p>
+        <section id="new-ceramics" class="new-products">
+            <h2 class="section-title">Новая керамика</h2>
+            <ul class="products__list">
+                <li class="product">
+                    <img class="product__image" src="/DPO/assets/img/Photo.png" alt="">
+                    <h3 class="product__title">Стул Данди</h3>
+                    <p class="product__price">&euro;250</p>
                 </li>
-                <li>
-                    <img src="/DPO/assets/img/Photo.png" alt="">
-                    <h3>Стул Данди</h3>
-                    <p>&euro;250</p>
+                <li class="product">
+                    <img class="product__image" src="/DPO/assets/img/image.png" alt="">
+                    <h3 class="product__title">Деревенские вазы</h3>
+                    <p class="product__price">&euro;155</p>
                 </li>
-                <li>
-                    <img src="/DPO/assets/img/Photoc.png" alt="">
-                    <h3>Стул Данди</h3>
-                    <p>&euro;250</p>
+                <li class="product">
+                    <img class="product__image" src="/DPO/assets/img/Photoa.png" alt="">
+                    <h3 class="product__title">Шелковая ваза</h3>
+                    <p class="product__price">&euro;125</p>
+                </li>
+                <li class="product">
+                    <img class="product__image" src="/DPO/assets/img/Photob.png" alt="">
+                    <h3 class="product__title">Лампа Люси</h3>
+                    <p class="product__price">&euro;399</p>
                 </li>
             </ul>
-            <button>Посмотреть коллекцию</button>
+            <button class="button button--secondary">Посмотреть коллекцию</button>
         </section>
 
-        <section>
-            <h2>Вступай в&nbsp;наш клуб и&nbsp;получай бонусы</h2>
-            <p>Подпишитесь на&nbsp;нашу рассылку и&nbsp;получайте эксклюзивные предложения о&nbsp;новых ассортиментах, распродажах, временных магазинах и&nbsp;многом другом</p>
-            <form>
-                <input type="email" placeholder="your@email.com">
-                <button type="submit">Подписаться</button>
+        <section id="popular-products" class="popular-products">
+            <h2 class="section-title">Наши популярные продукты</h2>
+            <ul class="products__list">
+                <li class="product product--large">
+                    <img class="product__image" src="/DPO/assets/img/Large.png" alt="">
+                    <h3 class="product__title">Диван из&nbsp;замши &laquo;Тополь&raquo;</h3>
+                    <p class="product__price">&euro;980</p>
+                </li>
+                <li class="product">
+                    <img class="product__image" src="/DPO/assets/img/Photo.png" alt="">
+                    <h3 class="product__title">Стул Данди</h3>
+                    <p class="product__price">&euro;250</p>
+                </li>
+                <li class="product">
+                    <img class="product__image" src="/DPO/assets/img/Photoc.png" alt="">
+                    <h3 class="product__title">Стул Данди</h3>
+                    <p class="product__price">&euro;250</p>
+                </li>
+            </ul>
+            <button class="button button--secondary">Посмотреть коллекцию</button>
+        </section>
+
+        <section id="newsletter" class="newsletter">
+            <h2 class="newsletter__title">Вступай в&nbsp;наш клуб и&nbsp;получай бонусы</h2>
+            <p class="newsletter__description">Подпишитесь на&nbsp;нашу рассылку и&nbsp;получайте эксклюзивные предложения о&nbsp;новых ассортиментах, распродажах, временных магазинах и&nbsp;многом другом</p>
+            <form class="newsletter__form">
+                <input class="newsletter__input" type="email" placeholder="your@email.com">
+                <button class="button button--primary" type="submit">Подписаться</button>
             </form>
         </section>
 
-        <section>
-            <h2>От&nbsp;студии в&nbsp;Лондоне до&nbsp;мирового бренда с&nbsp;более 400&nbsp;магазинами</h2>
-            <p>Когда мы&nbsp;основали Авион, идея была проста: сделать высококачественную мебель доступной для массового рынка.</p>
-            <p>Изготовленная вручную и&nbsp;с&nbsp;любовью мебель и&nbsp;товары для дома&nbsp;&mdash; это то, чем мы&nbsp;живём, дышим и&nbsp;чем занимаемся, поэтому наш бутик в&nbsp;Челси стал центром лондонского сообщества дизайнеров интерьера.</p>
-            <button>Связаться с&nbsp;нами</button>
-            <aside>
-                <img src="/DPO/assets/img/Image.png" alt="">
+        <section id="about" class="about">
+            <div class="about__content">
+                <h2 class="about__title">От&nbsp;студии в&nbsp;Лондоне до&nbsp;мирового бренда с&nbsp;более 400&nbsp;магазинами</h2>
+                <p class="about__description">Когда мы&nbsp;основали Авион, идея была проста: сделать высококачественную мебель доступной для массового рынка.</p>
+                <p class="about__description">Изготовленная вручную и&nbsp;с&nbsp;любовью мебель и&nbsp;товары для дома&nbsp;&mdash; это то, чем мы&nbsp;живём, дышим и&nbsp;чем занимаемся, поэтому наш бутик в&nbsp;Челси стал центром лондонского сообщества дизайнеров интерьера.</p>
+                <button class="button button--primary">Связаться с&nbsp;нами</button>
+            </div>
+            <aside class="about__image">
+                <img src="/DPO/assets/img/Image.png" alt="О нас">
             </aside>
         </section>
     </main>
 
-    <footer>
-        <nav>
-        <ul class="menu">
-            <li>Меню</li>
-            <li><a href="#">Новые поступления</a></li>
-            <li><a href="#">Бестселлеры</a></li>
-            <li><a href="#">Недавно просмотренное</a></li>
-            <li><a href="#">Популярное</a></li>
-            <li><a href="#">Все продукты</a></li>
-        </ul>
-        <ul class="categories">
-            <li>Категории</li>
-            <li><a href="#">Посуда</a></li>
-            <li><a href="#">Мебель</a></li>
-            <li><a href="#">Товары для дома</a></li>
-            <li><a href="#">Горшки</a></li>
-            <li><a href="#">Стулья</a></li>
-            <li><a href="#">Посуда</a></li>
-        </ul>
-        <ul class="our_company">
-            <li>Наша компания</li>
-            <li><a href="#">О&nbsp;нас</a></li>
-            <li><a href="#">Вакансии</a></li>
-            <li><a href="#">Связаться с&nbsp;нами</a></li>
-            <li><a href="#">Конфиденцальность</a></li>
-            <li><a href="#">Политика возвратов</a></li>
-        </ul>
-        </nav>
-        <aside>
-            <h2>Подписаться на&nbsp;нашу рассылку</h2>
-            <form>
-                <input type="email" placeholder="your@email.com">
-                <button type="submit">Подписаться</button>
+    <footer id="footer" class="footer">
+        <div class="footer__nav-container">
+            <nav class="footer__nav">
+                <ul class="footer__list">
+                    <li class="footer__list-title">Меню</li>
+                    <li class="footer__item"><a href="#hero" class="footer__link">Главная</a></li>
+                    <li class="footer__item"><a href="#new-ceramics" class="footer__link">Новая керамика</a></li>
+                    <li class="footer__item"><a href="#popular-products" class="footer__link">Популярное</a></li>
+                    <li class="footer__item"><a href="#features" class="footer__link">Преимущества</a></li>
+                    <li class="footer__item"><a href="#about" class="footer__link">О нас</a></li>
+                </ul>
+                <ul class="footer__list">
+                    <li class="footer__list-title">Категории</li>
+                    <li class="footer__item"><a href="#new-ceramics" class="footer__link">Керамика</a></li>
+                    <li class="footer__item"><a href="#popular-products" class="footer__link">Мебель</a></li>
+                    <li class="footer__item"><a href="#" class="footer__link">Товары для дома</a></li>
+                    <li class="footer__item"><a href="#" class="footer__link">Горшки</a></li>
+                    <li class="footer__item"><a href="#" class="footer__link">Стулья</a></li>
+                    <li class="footer__item"><a href="#" class="footer__link">Посуда</a></li>
+                </ul>
+                <ul class="footer__list">
+                    <li class="footer__list-title">Наша компания</li>
+                    <li class="footer__item"><a href="#about" class="footer__link">О&nbsp;нас</a></li>
+                    <li class="footer__item"><a href="#" class="footer__link">Вакансии</a></li>
+                    <li class="footer__item"><a href="#footer" class="footer__link">Связаться с&nbsp;нами</a></li>
+                    <li class="footer__item"><a href="#" class="footer__link">Конфиденцальность</a></li>
+                    <li class="footer__item"><a href="#" class="footer__link">Политика возвратов</a></li>
+                </ul>
+            </nav>
+        </div>
+        
+        <aside class="footer__newsletter">
+            <h2 class="footer__newsletter-title">Подписаться на&nbsp;нашу рассылку</h2>
+            <form class="footer__form">
+                <input class="footer__input" type="email" placeholder="your@email.com">
+                <button class="button button--primary" type="submit">Подписаться</button>
             </form>
         </aside>
-        <p>Copyright 2022 Avion LTD</p>
-        <aside>
-            <img src="/DPO/assets/icon/Logo--linkedin.png" alt="">
-            <img src="/DPO/assets/icon/Logo--pinterest.png" alt="">
-            <img src="/DPO/assets/icon/Logo--skype.png" alt="">
-        </aside>
+        
+        <div class="footer__bottom">
+            <p class="footer__copyright">Copyright 2022 Avion LTD</p>
+            <div class="footer__social">
+                <img class="social__icon" src="/DPO/assets/icon/Logo--linkedin.png" alt="LinkedIn">
+                <img class="social__icon" src="/DPO/assets/icon/Logo--pinterest.png" alt="Pinterest">
+                <img class="social__icon" src="/DPO/assets/icon/Logo--skype.png" alt="Skype">
+            </div>
+        </div>
     </footer>
 </body>
 </html>
